@@ -1,0 +1,38 @@
+# Deep Learning
+torch
+torchvision
+timm
+albumentations
+opencv-python-headless
+
+# Data
+kaggle
+pandas
+numpy
+Pillow
+
+# Explainability
+grad-cam
+
+# API
+fastapi
+uvicorn[standard]
+pydantic
+python-multipart
+
+# Dashboard
+streamlit
+plotly
+
+# Utils
+scikit-learn
+matplotlib
+seaborn
+loguru
+joblib
+tqdm
+python-dotenv
+
+# Testing
+pytest
+httpx

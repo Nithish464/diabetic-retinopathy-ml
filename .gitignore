@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.env
+venv/
+models/
+data/train_images/
+data/*.csv
+data/*.zip
+reports/
+.ipynb_checkpoints/
+.vscode/
